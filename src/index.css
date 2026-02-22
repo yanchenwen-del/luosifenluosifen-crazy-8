@@ -1,0 +1,29 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space+Grotesk", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-luosifen-red: #e63946;
+  --color-luosifen-orange: #f4a261;
+  --color-luosifen-yellow: #e9c46a;
+  --color-luosifen-green: #2a9d8f;
+  --color-luosifen-dark: #264653;
+}
+
+body {
+  @apply bg-luosifen-dark text-white font-sans overflow-hidden;
+  background-image: radial-gradient(circle at center, #2c5364, #203a43, #0f2027);
+}
+
+.card-shadow {
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+}
+
+.felt-bg {
+  background-color: #1a472a;
+  background-image: radial-gradient(circle at center, #2d5a3f 0%, #1a472a 100%);
+}
+
